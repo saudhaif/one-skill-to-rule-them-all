@@ -1,4 +1,4 @@
-<title>YALLA CREW · يلا كرو</title>
+<title>Laces It · ليز ات</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -258,7 +258,7 @@ textarea { min-height: 80px; resize: vertical; }
 
 <div id="app" dir="rtl" lang="ar">
   <div class="appbar pad">
-    <h1 class="logo">Yalla Crew <span>يلا كرو</span></h1>
+    <h1 class="logo">Laces It <span>ليز ات</span></h1>
     <select id="langSel" class="langsel" data-i18n-aria="langLabel">
       <option value="ar" lang="ar">عربي</option>
       <option value="en" lang="en">English</option>
@@ -350,7 +350,7 @@ textarea { min-height: 80px; resize: vertical; }
 
   <div class="fab-wrap"><div class="in"><button class="fab" id="fab" type="button" aria-label="+">+</button></div></div>
 
-  <nav class="tabbar" aria-label="Yalla Crew">
+  <nav class="tabbar" aria-label="Laces It">
     <div class="in">
       <button type="button" data-tab="rides">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="17" r="3.5"/><circle cx="18.5" cy="17" r="3.5"/><path d="M5.5 17l4-8h6l3 8M9.5 9l3 8h-7M14 6h3"/></svg>
@@ -1008,7 +1008,7 @@ textarea { min-height: 80px; resize: vertical; }
     state.ai[r.id] = t("thinking"); renderRides();
     const start = new Date(r.startAt);
     const run = sportOf(r) === "run";
-    const prompt = `You help a UAE ${run ? "running" : "cycling"} group called Yalla Crew. Write 6 short bullet points to prepare for this ${run ? "run" : "ride"}: water and fuelling for UAE heat at this start time, gear, splitting into ${run ? "pace" : "speed"} groups, and road safety. Reply in ${t("aiLang")}. Plain text, no Markdown, each point on its own line starting with "•".
+    const prompt = `You help a UAE ${run ? "running" : "cycling"} group called Laces It. Write 6 short bullet points to prepare for this ${run ? "run" : "ride"}: water and fuelling for UAE heat at this start time, gear, splitting into ${run ? "pace" : "speed"} groups, and road safety. Reply in ${t("aiLang")}. Plain text, no Markdown, each point on its own line starting with "•".
 
 Sport: ${run ? "running" : "cycling"}
 Title: ${txt(r, "title")}
